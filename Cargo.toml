@@ -13,8 +13,8 @@ rusqlite = { version = "0.40", features = ["bundled"] }
 rusqlite_migration = { version = "2", features = ["from-directory"] }
 include_dir = "0.7"
 pulldown-cmark = "0.13"
-notify = "8"
-notify-debouncer-full = "0.7"
+notify = "9"
+notify-debouncer-full = "0.8"
 serde = { version = "1", features = ["derive"] }
 yaml_serde = "0.10"
 chrono = "0.4"
